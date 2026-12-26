@@ -26,7 +26,7 @@
     <rect x="438.22" y="124" width="16.27" height="12" fill="#f34b7d" />
     <rect x="456.50" y="124" width="13.56" height="12" fill="#701516" />
     <rect x="472.06" y="124" width="4.97" height="12" fill="#3572A5" />
-    <rect x="479.03" y="124" width="4.52" height="12" fill="#438eff" />
+    <rect x="479.03" y="124" width="4.97" height="12" fill="#438eff" />
   </g>
   <circle cx="21" cy="159" r="5" fill="#f1e05a" />
   <text x="31" y="152" fill="#ffffff" font-size="14" font-family="'Segoe UI', Segoe, sans-serif" dominant-baseline="hanging"><tspan font-weight="600">Kotlin</tspan><tspan fill="#8b949e"> 69.1%</tspan></text>
@@ -43,7 +43,7 @@
   <circle cx="21" cy="203" r="5" fill="#701516" />
   <text x="31" y="196" fill="#ffffff" font-size="14" font-family="'Segoe UI', Segoe, sans-serif" dominant-baseline="hanging"><tspan font-weight="600">JavaScript</tspan><tspan fill="#8b949e"> 3.0%</tspan></text>
   <circle cx="177" cy="203" r="5" fill="#3572A5" />
-  <text x="187" y="196" fill="#ffffff" font-size="14" font-family="'Segoe UI', Segoe, sans-serif" dominant-baseline="hanging"><tspan font-weight="600">PHP</tspan><tspan fill="#8b949e"> 1.1%</tspan></text>
+  <text x="187" y="196" fill="#ffffff" font-size="14" font-family="'Segoe UI', Segoe, sans-serif" dominant-baseline="hanging"><tspan font-weight="600">C++</tspan><tspan fill="#8b949e"> 1.1%</tspan></text>
   <circle cx="333" cy="203" r="5" fill="#438eff" />
-  <text x="343" y="196" fill="#ffffff" font-size="14" font-family="'Segoe UI', Segoe, sans-serif" dominant-baseline="hanging"><tspan font-weight="600">C++</tspan><tspan fill="#8b949e"> 1.0%</tspan></text>
+  <text x="343" y="196" fill="#ffffff" font-size="14" font-family="'Segoe UI', Segoe, sans-serif" dominant-baseline="hanging"><tspan font-weight="600">PHP</tspan><tspan fill="#8b949e"> 1.1%</tspan></text>
 </svg>
